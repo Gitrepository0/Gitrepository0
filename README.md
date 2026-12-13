@@ -1,15 +1,16 @@
 <div align="center">
 
-<!-- Animated Waving Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:0F172A&height=220&section=header&text=Ashutosh%20Gupta&fontSize=52&fontColor=00D2FF&fontAlignY=38&desc=Senior%20Azure%20DevOps%20Engineer%20%E2%80%A2%20Terraform%20%E2%80%A2%20AKS%20%E2%80%A2%20ADO%20%26%20GitHub%20CI%2FCD&descSize=17&descAlignY=62&descColor=A78BFA&animation=twinkling&fontFamily=Outfit" width="100%" alt="Ashutosh Gupta Header" />
+<!-- Executive Header -->
+<h1>Ashutosh Gupta</h1>
+<p><strong>Senior Azure DevOps Engineer &bull; Terraform &bull; AKS &bull; Azure DevOps (ADO) &amp; GitHub CI/CD</strong></p>
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://gitrepository0.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=820&lines=Senior+Azure+DevOps+Engineer+%7C+Terraform+%7C+CI%2FCD+(ADO+%26+GitHub)+%7C+AKS;Cloud+Migration+Architect+%7C+Platform+Engineering+%7C+DevSecOps" alt="Role Titles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=680&lines=Senior+Azure+DevOps+Engineer+%7C+Terraform+%7C+AKS;Cloud+Migration+Architect+%7C+ADO+%26+GitHub+CI%2FCD" alt="Role Titles" />
 </a>
 <br/>
 <a href="https://gitrepository0.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=A78BFA&center=true&vCenter=true&width=820&lines=Azure+Landing+Zones+%E2%80%A2+Hub-Spoke+%26+vWAN+%E2%80%A2+Private+Endpoints+%E2%80%A2+Azure+Policy;Modular+Terraform+%E2%80%A2+ADO+Multi-Stage+YAML+%E2%80%A2+GitHub+Actions+OIDC+%E2%80%A2+Terratest" alt="Architectural Focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1200&color=A78BFA&center=true&vCenter=true&width=680&lines=Azure+Landing+Zones+%E2%80%A2+Hub-Spoke+%26+Private+Endpoints;Modular+Terraform+%E2%80%A2+ADO+YAML+%E2%80%A2+OIDC+%E2%80%A2+Terratest" alt="Architectural Focus" />
 </a>
 
 <br/>
@@ -205,4 +206,6 @@ flowchart LR
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gitrepository0&theme=tokyo-night&bg_color=0A1120&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+<div align="center">
+  <sub><strong>Ashutosh Gupta</strong> &bull; Senior Azure DevOps Engineer &bull; <a href="https://gitrepository0.github.io">Portfolio</a> &bull; <a href="https://www.linkedin.com/in/ashutosh-gupta-03345615/">LinkedIn</a></sub>
+</div>
