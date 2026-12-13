@@ -196,14 +196,10 @@ flowchart LR
 | **Observability &amp; Scripting** | Prometheus, Grafana, Azure Monitor, Chaos Studio, Loki, PowerShell, Python, Bash |
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gitrepository0&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-  <br/><br/>
   <img src="https://github-readme-stats.vercel.app/api?username=Gitrepository0&show_icons=true&theme=tokyonight&bg_color=0A1120&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gitrepository0&layout=compact&theme=tokyonight&bg_color=0A1120&hide_border=true" height="165" alt="Top Languages" />
   <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gitrepository0&theme=tokyonight&background=0A1120&hide_border=true" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gitrepository0&theme=tokyo-night&bg_color=0A1120&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
 <div align="center">
